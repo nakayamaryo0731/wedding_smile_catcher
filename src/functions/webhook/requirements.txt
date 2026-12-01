@@ -7,7 +7,7 @@ line-bot-sdk==3.27.0
 # Google Cloud Libraries
 google-cloud-firestore==2.34.1
 google-cloud-storage==3.17.1
-google-cloud-logging==3.17.0
+google-cloud-logging==3.17.1
 google-cloud-secret-manager==2.32.0
 
 # HTTP and async
