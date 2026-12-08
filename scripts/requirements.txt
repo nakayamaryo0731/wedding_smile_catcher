@@ -6,7 +6,7 @@ line-bot-sdk==3.28.0
 
 # Google Cloud Libraries
 google-cloud-firestore==2.34.2
-google-cloud-storage==3.17.2
+google-cloud-storage==3.17.3
 
 # Image processing (for rich menu setup, image restore)
 Pillow>=13.0.0
