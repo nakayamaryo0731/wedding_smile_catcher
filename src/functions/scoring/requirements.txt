@@ -13,7 +13,7 @@ google-genai==3.9.0
 
 # Image processing for Average Hash
 Pillow==13.0.0
-imagehash==4.3.2
+imagehash==5.0.3
 
 # Utilities
 python-dotenv==1.2.4
