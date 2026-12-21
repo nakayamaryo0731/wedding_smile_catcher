@@ -15,7 +15,7 @@ imagehash>=4.3.1
 line-bot-sdk>=3.28.0
 
 # Cloud Functions
-functions-framework>=3.10.2
+functions-framework>=3.10.3
 
 # Utilities
 requests>=2.34.2
