@@ -9,7 +9,7 @@ google-genai>=3.6.1
 
 # Image processing
 Pillow>=12.3.0
-imagehash>=4.3.1
+imagehash>=5.0.3
 
 # LINE Bot SDK
 line-bot-sdk>=3.28.0

@@ -12,7 +12,7 @@ google-cloud-storage==3.18.1
 Pillow>=13.0.0
 
 # Image restore (perceptual hash matching for restore_event_images.py)
-imagehash==4.3.2
+imagehash==5.0.3
 scipy>=1.18.1
 numpy>=2.5.5
 requests>=2.34.2
