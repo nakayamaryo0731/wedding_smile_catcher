@@ -19,4 +19,4 @@ functions-framework>=3.10.3
 
 # Utilities
 requests>=2.34.2
-tqdm>=4.70.1
+tqdm>=4.70.2
